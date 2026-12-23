@@ -1,0 +1,22 @@
+<!doctype html>
+<!-- The game itself: the client's own page (game/index.html: their markup, stylesheet and classic scripts, copied in at build
+     time by vite.gamebull.config.ts, unchanged, with gb/storage-shim.js before them and gb/client-hooks.js after their salon.js;
+     their <body class="salonTheme"> carried over), then the GameBull shell. Loaded by index.html in a frame filling the page
+     (their CSS centres their 9:16 .screen in it). -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>サロンタイル</title>
+<link rel="icon" type="image/png" href="./gb/favicon-DyseaeGz.png">
+<script src="gb/storage-shim.js?v=1"></script>
+<meta name="theme-color" content="#12585b"><meta name="description" content="美容室をテーマにした、3分間のタイルパズル。スマートフォンから遊べるテスト版です。"><meta property="og:title" content="サロンタイル"><meta property="og:description" content="美容道具モチーフの3分間タイルパズル・テスト版"><meta property="og:type" content="website"><meta property="og:image" content="https://tile-master-browser-20261014.kobayashi1976.chatgpt.site/assets/salon/thumbnail-soft.png"><link rel="icon" type="image/svg+xml" href="assets/salon/sparkle.svg"><link rel="stylesheet" href="salon.css?v=soft-1&b=1">
+  <script type="module" crossorigin src="./gb/app-BViZE3iO.js"></script>
+  <link rel="modulepreload" crossorigin href="./gb/nozoom-DI06iLVr.js">
+  <link rel="stylesheet" crossorigin href="./gb/app-Cu9rJ6Kb.css">
+</head>
+<body class="salonTheme">
+<main class="screen"><div id="oceanEffects" class="oceanEffects" aria-hidden="true"></div><section class="game" aria-label="サロンタイル"><div class="gameTop"><div id="lives" class="lives" role="status" aria-label="残りライフ 3 / 3">♥ ♥ ♥</div><div class="scoreTitle"><span>スコア</span><b id="score">0</b></div><div class="timeTitle"><span class="timeLabel">◷ 残り時間</span><span id="time">03:00</span></div></div><div class="progress"><div id="progress"></div></div><div class="boardWrap"><div id="board"></div></div><div id="tray" aria-label="手持ちタイル"></div></section><button id="muteButton" class="muteButton" aria-label="ミュートにする" aria-pressed="false">🔊</button><section id="homeScreen" class="homeScreen"><p class="smallTitle">HAIR &amp; BEAUTY</p><div class="homeBrand">SALON TILE</div><h1>サロンタイル</h1><div class="homeMusic" aria-hidden="true"><i class="heroTile"><i class="musicArt" style="--sx:0%;--sy:0%"></i></i><i class="heroTile"><i class="musicArt" style="--sx:33.3333%;--sy:0%"></i></i><i class="heroTile"><i class="musicArt" style="--sx:66.6667%;--sy:0%"></i></i></div><button id="playButton" class="imageButton">あそぶ</button></section><section id="overlay" class="overlay resultScreen" role="dialog" aria-label="スコア結果" aria-modal="true" hidden><span id="badge" hidden></span><div class="resultBrand">サロンタイル</div><h2 id="overlayTitle"></h2><p class="thanks">おつかれさまでした</p><p id="overlayText" class="srOnly"></p><div class="totalPanel"><span>合計スコア</span><strong id="resultScore">0</strong></div><section class="scoreBreakdown" aria-label="スコア内容"><div><span id="tilesLabel">消したタイル</span><span id="tilesQuantity" class="resultQuantity"></span><strong id="tilePoints"></strong></div><div><span id="clearedLabel">ステージクリア</span><span id="clearedQuantity" class="resultQuantity"></span><strong id="clearPoints"></strong></div><div><span id="lostLabel">ライフ消滅</span><span id="lostQuantity" class="resultQuantity"></span><strong id="lifePenalty"></strong></div></section><button id="primary" class="primary" aria-label="スコア登録">スコア登録</button><p id="registerStatus" role="status"></p></section></main><script src="data.js?v=salon-chic-1&b=1"></script><script src="engine.js?v=salon-chic-1&b=1"></script><script src="boards.js?v=salon-chic-1&b=1"></script><script src="board-picker.js?v=salon-chic-1&b=1"></script><script src="ocean-crops.js?v=salon-chic-1&b=1"></script><script src="scoring.js?v=salon-chic-1&b=1"></script><script src="app.js?v=salon-chic-1&b=1"></script><script src="design.js?v=salon-chic-1&b=1"></script><script src="effects.js?v=salon-chic-1&b=1"></script><script src="audio.js?v=salon-bgm-1&b=1"></script><script src="salon.js?v=salon-chic-1&b=1"></script><script src="gb/client-hooks.js?v=1"></script>
+<div id="gb-root"></div>
+</body>
+</html>
